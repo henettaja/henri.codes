@@ -64,7 +64,7 @@ const sectionsByMode = {
         id: 'work',
         label: './work.txt',
         title: '',
-        body: 'I build and maintain production applications, focusing on maintainable front-end architecture. Recent work includes public sector and societally significant systems. I contribute across the tech stack and work directly with client teams, taking ownership of technical direction. I see technical quality as part of delivering a better product, not as a separate concern. I’m especially drawn to projects that aim to leave the world better than they found it. I’m also regularly thanked for enjoyable collaboration by non-technical clients.',
+        body: 'I build and maintain production applications, focusing on maintainable front-end architecture. Recent work includes public sector and public-interest systems. I contribute across the tech stack and work directly with client teams, taking ownership of technical direction. I see technical quality as part of delivering a better product, not as a separate concern. I’m especially drawn to projects that aim to leave the world better than they found it. I’m also regularly thanked for enjoyable collaboration by non-technical clients.',
         details: [],
       },
       {
